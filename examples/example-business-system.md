@@ -1,10 +1,10 @@
-# Bloom & Co. — Claude Business Brain
-*Example output from the Business Brain Workshop*
+# Bloom & Co. — Claude Business System
+*Example output from the Systemize Your Business Workshop*
 *Built by JDesigns Strategist LLC — jdesigns.info*
 
 ---
 
-> This is what your Business Brain document looks like when it's done.
+> This is what your Business System document looks like when it's done.
 > Every section below was built from answers to the workshop questions.
 > Your version will have YOUR business information.
 
@@ -129,5 +129,5 @@ I serve a lot of clients who've had bad experiences with "wellness" programs tha
 
 ---
 
-*Example built by the Business Brain Workshop*
+*Example built by the Systemize Your Business Workshop*
 *JDesigns Strategist LLC — jdesigns.info | fiverr.com/jazz96designs*

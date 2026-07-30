@@ -6,7 +6,7 @@ Read CLAUDE.md to confirm the setup is complete. Then display the completion scr
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  ✓  YOUR BUSINESS BRAIN IS BUILT
+  ✓  YOUR BUSINESS SYSTEM IS BUILT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
@@ -20,19 +20,19 @@ Here's everything you just built:
   Claude Code reads this automatically every session in this folder.
   Your business context is always loaded. No explaining yourself every time.
 
-  business-brain/my-business-brain.md
-  Your full Business Brain. Upload this to Claude.ai Projects
+  business-system/my-business-system.md
+  Your full Business System. Upload this to Claude.ai Projects
   and the system works in your browser too — not just the terminal.
 
-  business-brain/my-brand-kit.md
+  business-system/my-brand-kit.md
   Your colors, fonts, and logo — documented and ready.
   Claude references this when helping with content and design direction.
 
-  business-brain/my-prompts.md
+  business-system/my-prompts.md
   10 prompts written for your business.
   Copy. Fill in the brackets. Send.
 
-  business-brain/workflow-map.md
+  business-system/workflow-map.md
   "When X happens → use this prompt."
   Your quick-reference guide for any situation.
 
@@ -40,12 +40,12 @@ Here's everything you just built:
 
 ## SET UP CLAUDE.AI PROJECTS (5 minutes)
 
-Your Brain works in Claude Code right now. To use it on claude.ai too:
+Your Business System works in Claude Code right now. To use it on claude.ai too:
 
   1. Go to claude.ai and log in
   2. Click Projects in the left sidebar
   3. Click New Project — name it after your business
-  4. Click Add to Project Knowledge → upload my-business-brain.md
+  4. Click Add to Project Knowledge → upload my-business-system.md
   5. Click Edit Project Instructions → copy everything from your CLAUDE.md
      and paste it there
   6. Test it: type "Summarize what you know about my business"
@@ -54,11 +54,11 @@ Done. Now Claude.ai knows your business too — on any device, any browser.
 
 ---
 
-## KEEPING YOUR BRAIN CURRENT
+## KEEPING YOUR SYSTEM CURRENT
 
 Your business will change. When it does:
 
-  - Open my-business-brain.md and edit whatever changed
+  - Open my-business-system.md and edit whatever changed
   - Re-upload it to your Claude.ai Project (replace the old version)
   - In Claude Code, your CLAUDE.md updates automatically next session
 
@@ -73,12 +73,12 @@ Want Claude to handle more? Add to your prompt library any time.
 Every time you find yourself writing the same message twice —
 that's a prompt waiting to be built.
 
-Type /brain-help to see all available commands.
+Type /system-help to see all available commands.
 
 ---
 
 ```
-Built with the Business Brain Workshop
+Built with the Systemize Your Business Workshop
 by Jasmine — JDesigns Strategist LLC
 jdesigns.info | fiverr.com/jazz96designs
 ```

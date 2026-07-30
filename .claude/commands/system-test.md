@@ -1,4 +1,4 @@
-Read CLAUDE.md and business-brain/my-business-brain.md fully before doing anything.
+Read CLAUDE.md and business-system/my-business-system.md fully before doing anything.
 
 ## OPENING MESSAGE
 
@@ -8,13 +8,13 @@ Display this:
 
 Let's make sure this actually works.
 
-I'm generating something real for your business right now — no brackets, no fill-ins, just a finished draft using everything in your Brain. Something you could actually send or post today.
+I'm generating something real for your business right now — no brackets, no fill-ins, just a finished draft using everything in your Business System. Something you could actually send or post today.
 
 ---
 
 ## WHAT TO DO
 
-1. Read CLAUDE.md and business-brain/my-business-brain.md.
+1. Read CLAUDE.md and business-system/my-business-system.md.
 
 2. Based on their business type and most drained/time-consuming task (Q18 from setup), pick the single most useful demo:
    - Service provider with clients → a reply to a new inquiry
@@ -38,7 +38,7 @@ Every time you open Claude in this folder — or in your Claude.ai Project — i
 
 ---
 
-6. Create `business-brain/workflow-map.md`:
+6. Create `business-system/workflow-map.md`:
 
 ```markdown
 # My Workflow Map
@@ -82,6 +82,6 @@ Copy this format: | [When this happens] | [Prompt name or description] |
 
 ---
 
-✓  business-brain/workflow-map.md — created
+✓  business-system/workflow-map.md — created
 
-You're done building. Type /brain-done to see everything you made and what to do next.
+You're done building. Type /system-done to see everything you made and what to do next.

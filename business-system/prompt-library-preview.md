@@ -1,10 +1,10 @@
 # Prompt Library — Preview
 **JDesigns Strategist LLC**
-Built by the Business Brain Workshop
+Built by the Systemize Your Business Workshop
 
 This is a preview of your custom prompt library — 3 prompts built specifically for your business, your voice, and your most common tasks.
 
-Your full prompt library (covering all 10 tasks you listed) gets built in the next step: /brain-prompts
+Your full prompt library (covering all 10 tasks you listed) gets built in the next step: /system-prompts
 
 ---
 
@@ -62,7 +62,7 @@ Label it [DRAFT — REVIEW BEFORE POSTING].
 
 ## PROMPT 3 — Follow Up with a Quiet Lead
 
-**When to use:** Someone was interested in the Claude Business Brain Setup (or another offer), asked questions, then went quiet. You want to follow up without sounding desperate or pushy.
+**When to use:** Someone was interested in the Systemize Your Business (or another offer), asked questions, then went quiet. You want to follow up without sounding desperate or pushy.
 
 **Paste this into Claude:**
 
@@ -71,7 +71,7 @@ You are my business assistant. My name is Jasmine. I run JDesigns Strategist LLC
 
 My voice: direct, professional, friendly but firm. Short. No pressure. No fake urgency. Never "just checking in" or "I don't want to bother you."
 
-I need to follow up with someone who was interested in [OFFER NAME — e.g. Claude Business Brain Setup] but hasn't responded in [NUMBER OF DAYS] days. The last thing I said was:
+I need to follow up with someone who was interested in [OFFER NAME — e.g. Systemize Your Business] but hasn't responded in [NUMBER OF DAYS] days. The last thing I said was:
 [PASTE YOUR LAST MESSAGE OR DESCRIBE IT]
 
 Write a follow-up message that:
@@ -87,4 +87,4 @@ Label it [DRAFT — REVIEW BEFORE SENDING].
 
 *Full prompt library — covering all 10 of your daily tasks — is built in the next step.*
 
-Type /brain-prompts to continue.
+Type /system-prompts to continue.

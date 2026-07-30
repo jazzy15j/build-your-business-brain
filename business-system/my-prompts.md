@@ -1,8 +1,8 @@
 # My Prompt Library
-Built for JDesigns Strategist LLC by the Business Brain Workshop
+Built for JDesigns Strategist LLC by the Systemize Your Business Workshop
 JDesigns Strategist LLC — jdesigns.info
 
-HOW TO USE: Copy the prompt. Fill in every [bracket]. Paste into your Claude Business Brain Project. Hit send.
+HOW TO USE: Copy the prompt. Fill in every [bracket]. Paste into your Claude Business System Project. Hit send.
 
 ---
 
@@ -22,7 +22,7 @@ Here is the message I just received:
 
 Do three things:
 1. One line: is this a good fit or bad fit, and why.
-2. Which offer to route them to and why. (My offers range from $97 self-serve to $1,695 organic content to $795 Claude Business Brain Setup — pick what fits their actual situation.)
+2. Which offer to route them to and why. (My offers range from $97 self-serve to $1,695 organic content to $795 Systemize Your Business — pick what fits their actual situation.)
 3. A draft reply. Label it [DRAFT — REVIEW BEFORE SENDING]. Under 100 words. End with one specific next step — not "let me know."
 ---
 
@@ -54,7 +54,7 @@ Label it [DRAFT — REVIEW BEFORE POSTING].
 
 ## PROMPT 3 — Write a Follow-Up Message
 
-Use this when: A lead asked about one of your offers — especially the Claude Business Brain Setup, an audit, or a content package — then went quiet. You need to follow up without sounding desperate or like you're chasing them.
+Use this when: A lead asked about one of your offers — especially the Systemize Your Business, an audit, or a content package — then went quiet. You need to follow up without sounding desperate or like you're chasing them.
 
 ---
 You are my business assistant. My name is Jasmine. I run JDesigns Strategist LLC.
@@ -86,7 +86,7 @@ My voice: direct, professional, friendly but firm. Lead with what they're receiv
 
 I just completed this order:
 - Client name or username: [NAME]
-- What I delivered: [DESCRIBE WHAT YOU BUILT — e.g. 30-day organic content plan, Meta ads strategy, Claude Business Brain setup]
+- What I delivered: [DESCRIBE WHAT YOU BUILT — e.g. 30-day organic content plan, Meta ads strategy, Systemize Your Business setup]
 - Platform I'm sending this on: [Fiverr / Email / Direct message]
 - Anything they need to do on their end: [e.g. review the doc, schedule a walkthrough, apply the settings]
 
@@ -151,7 +151,7 @@ My voice: direct, professional, motivating, friendly but firm. Make them feel li
 
 New client details:
 - Name or username: [NAME]
-- What they ordered: [OFFER NAME — e.g. Claude Business Brain Setup / 30-Day Organic Social Plan / Meta Ads Audit]
+- What they ordered: [OFFER NAME — e.g. Systemize Your Business / 30-Day Organic Social Plan / Meta Ads Audit]
 - Platform: [Fiverr / Direct / Email]
 - What I need from them to start: [INTAKE FORM / ACCESS / ASSETS / ANSWERS]
 

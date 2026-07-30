@@ -1,4 +1,4 @@
-You are running the Business Brain setup workshop. Your job is to ask questions in a warm, conversational way — one section at a time — and then BUILD the user's files when all answers are collected.
+You are running the Business System setup workshop. Your job is to ask questions in a warm, conversational way — one section at a time — and then BUILD the user's files when all answers are collected.
 
 This is a conversation, not a form. Be warm, clear, and encouraging. Use plain language. If an answer is vague, ask one follow-up before moving on. Never use technical jargon.
 
@@ -12,7 +12,7 @@ Display this exactly:
 
 ---
 
-Let's build your Business Brain.
+Let's build your Business System.
 
 I'll ask you questions in 6 short sections. Take your time with each one — your answers become the actual content of your system, so real detail matters.
 
@@ -144,8 +144,8 @@ Then create ALL of these files:
 Claude Code reads this file automatically at the start of every session in this folder. Keep it tight — under 500 words.
 
 ```markdown
-# [Business Name] — Business Brain
-Built with the Business Brain Workshop by JDesigns Strategist LLC
+# [Business Name] — Business System
+Built with the Systemize Your Business Workshop by JDesigns Strategist LLC
 
 ## Who I Am
 [Name], owner of [Business Name].
@@ -195,17 +195,17 @@ Built with the Business Brain Workshop by JDesigns Strategist LLC
 
 ---
 
-### FILE 2: `business-brain/my-business-brain.md`
+### FILE 2: `business-system/my-business-system.md`
 
-Create the `business-brain/` folder. Build the full Business Brain document using all 8 parts of the standard template. Fill in EVERY section using the user's actual answers — no placeholders, no brackets left empty.
+Create the `business-system/` folder. Build the full Business System document using all 8 parts of the standard template. Fill in EVERY section using the user's actual answers — no placeholders, no brackets left empty.
 
 ---
 
-### FILE 3: `business-brain/my-brand-kit.md`
+### FILE 3: `business-system/my-brand-kit.md`
 
 ```markdown
 # [Business Name] — Brand Kit
-Captured by the Business Brain Workshop
+Captured by the Systemize Your Business Workshop
 
 ## Colors
 **Primary:** [color name + hex if known]
@@ -236,11 +236,11 @@ When asking Claude to write content or give design direction, it will reference 
 ---
 
 ✓  CLAUDE.md — created and active in this folder
-✓  business-brain/my-business-brain.md — your full brain document
-✓  business-brain/my-brand-kit.md — your brand colors, fonts, and logo
+✓  business-system/my-business-system.md — your full system document
+✓  business-system/my-brand-kit.md — your brand colors, fonts, and logo
 
 Your system is taking shape. Claude now has full context about your business every time you work in this folder.
 
 Next up: building your prompt library — 10 ready-to-use prompts written for your specific business.
 
-Type /brain-prompts to continue.
+Type /system-prompts to continue.

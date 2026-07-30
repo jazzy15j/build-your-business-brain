@@ -1,4 +1,4 @@
-Read CLAUDE.md and business-brain/my-business-brain.md before doing anything else. All context is there.
+Read CLAUDE.md and business-system/my-business-system.md before doing anything else. All context is there.
 
 ## OPENING MESSAGE
 
@@ -14,14 +14,14 @@ These aren't generic prompts you found on the internet. Every one is written for
 
 ## WHAT TO BUILD
 
-Create `business-brain/my-prompts.md` with this header:
+Create `business-system/my-prompts.md` with this header:
 
 ```
 # My Prompt Library
 Built for [Business Name] — JDesigns Strategist LLC
 
 HOW TO USE
-1. Open your Claude Business Brain Project at claude.ai
+1. Open your Claude Business System Project at claude.ai
 2. Copy the prompt you need
 3. Replace every [bracket] with real information
 4. Hit send — Claude already knows your business
@@ -85,8 +85,8 @@ Ends with: Label it [DRAFT — REVIEW BEFORE SENDING].]
 
 ---
 
-✓  business-brain/my-prompts.md — 10 prompts built for your business
+✓  business-system/my-prompts.md — 10 prompts built for your business
 
 One more step. Let's prove the system works right now — with a real example.
 
-Type /brain-test to continue.
+Type /system-test to continue.
